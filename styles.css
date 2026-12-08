@@ -358,7 +358,7 @@ address {
 @media (min-width: 52rem) {
   .hero img {
     aspect-ratio: 16 / 9;
-    object-position: center 82%;
+    object-position: center 58%;
   }
 
   .break-goldfish {
