@@ -114,6 +114,11 @@ a:hover {
   outline-offset: 3px;
 }
 
+.writing-link {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
 .lang {
   display: inline-flex;
   gap: 0.25rem;
