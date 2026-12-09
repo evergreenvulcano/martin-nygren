@@ -415,4 +415,14 @@ address {
 
 
 /* Keep the new 4:3 portrait centered in the wide homepage hero. */
-.hero-home img { object-position: center 50%; }
+.hero-home img {
+  object-position: center 50%;
+  max-height: 48vh;
+  max-height: 48svh;
+}
+@media (min-width: 52rem) {
+  .hero-home img { max-height: 42vh; max-height: 42svh; }
+}
+@media print {
+  .hero-home img { max-height: 4.5in; }
+}
