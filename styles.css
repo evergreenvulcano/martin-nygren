@@ -421,7 +421,13 @@ address {
   max-height: 48svh;
 }
 @media (min-width: 52rem) {
-  .hero-home img { max-height: 42vh; max-height: 42svh; }
+  .hero-home img {
+    height: 65vh;
+    height: 65svh;
+    max-height: none;
+    object-fit: contain;
+    object-position: center;
+  }
 }
 @media print {
   .hero-home img { max-height: 4.5in; }
